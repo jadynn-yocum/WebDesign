@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Your Gear — ReTrek</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">ReTrek</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse Gear</a></li>
+        <li><a href="sell.html" class="active">Sell Gear</a></li>
+        <li><a href="about.html">About &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Component 10: Quick Intro Header (Library) -->
+    <section class="page-intro">
+      <h1>Pass Your Gear Along</h1>
+      <p>Have a pack, tent, or jacket sitting in the closet? List it in under two minutes and connect with local hikers.</p>
+    </section>
+
+    <!-- Component 11: Gear Upload Form (Scratch) -->
+    <section class="upload-section card-box">
+      <h2>Create a Listing</h2>
+      <form id="sell-form" class="stacked-form">
+        <label for="gear-title">Item Title</label>
+        <input type="text" id="gear-title" required placeholder="e.g., Black Diamond Spot 400 Headlamp">
+
+        <div class="form-row">
+          <div>
+            <label for="gear-category">Category</label>
+            <select id="gear-category" required>
+              <option value="tents">Tents &amp; Shelter</option>
+              <option value="packs">Backpacks</option>
+              <option value="jackets">Jackets &amp; Layers</option>
+              <option value="boots">Hiking Boots</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="gear-condition">Condition</label>
+            <select id="gear-condition" required>
+              <option value="Like New">Like New</option>
+              <option value="Good">Good</option>
+              <option value="Well Loved">Well Loved</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="gear-price">Asking Price ($)</label>
+            <input type="number" id="gear-price" min="1" required placeholder="65">
+          </div>
+        </div>
+
+        <label for="gear-notes">Condition &amp; Wear Notes</label>
+        <textarea id="gear-notes" rows="4" required placeholder="Mention any scuffs, patched holes, sizing fit, or included accessories..."></textarea>
+
+        <label for="gear-photo">Upload Gear Photo</label>
+        <input type="file" id="gear-photo" accept="image/*">
+
+        <button type="submit" class="btn btn-primary">Publish Listing</button>
+        <p id="sell-status" class="form-status"></p>
+      </form>
+    </section>
+
+    <!-- Component 12: Pricing Tips Box (Library) -->
+    <section class="tips-box">
+      <h2>Quick Tips for Pricing Used Gear</h2>
+      <ul>
+        <li><strong>Start around 40–60% of retail:</strong> Like-new items from the last two seasons sell fastest near half price.</li>
+        <li><strong>Be honest about wear:</strong> Mentioning a small patch or zipper quirk upfront builds trust and avoids wasted meetups.</li>
+        <li><strong>Snap photos in daylight:</strong> Pitch the tent or lay the jacket flat outside so buyers can see the real color and condition.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ReTrek Outdoor Exchange. Keep good gear on the trail.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

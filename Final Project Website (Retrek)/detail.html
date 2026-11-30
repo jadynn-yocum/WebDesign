@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REI Half Dome 2 Plus Tent — ReTrek</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">ReTrek</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html" class="active">Browse Gear</a></li>
+        <li><a href="sell.html">Sell Gear</a></li>
+        <li><a href="about.html">About &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Component 7: Item Photo Gallery (Scratch) -->
+    <section class="photo-gallery">
+      <div class="main-photo-wrap">
+        <img id="main-gear-photo" src="images/gear/tent-sample.jpg" alt="Main gear view">
+      </div>
+      <div class="thumb-row">
+        <img class="thumb active" src="images/gear/tent-sample.jpg" alt="Tent pitched view">
+        <img class="thumb" src="images/gear/tent-inside.jpg" alt="Tent interior view">
+        <img class="thumb" src="images/gear/tent-packed.jpg" alt="Tent packed in stuff sack">
+      </div>
+    </section>
+
+    <!-- Component 8: Condition & Specs (Scratch) -->
+    <section class="gear-specs card-box">
+      <div class="specs-header">
+        <div>
+          <span class="tag">Like New</span>
+          <h1>REI Co-op Half Dome 2 Plus Tent</h1>
+        </div>
+        <p class="detail-price">$145 <small>(Retail: $329)</small></p>
+      </div>
+
+      <ul class="specs-list">
+        <li><strong>Brand:</strong> REI Co-op</li>
+        <li><strong>Capacity / Size:</strong> 2-Person, 3-Season</li>
+        <li><strong>Weight:</strong> 5 lbs 5 oz</li>
+        <li><strong>Pickup Area:</strong> Missoula, MT (Central / University District)</li>
+      </ul>
+
+      <div class="wear-notes">
+        <h3>Wear &amp; Tear Notes</h3>
+        <p>Used on three weekend trips in the Bitterroot last summer. Zippers, rainfly, and poles are in great shape with zero rips or leaks. Includes original footprint and stakes.</p>
+      </div>
+    </section>
+
+    <!-- Component 9: Message Seller Box (Scratch) -->
+    <section class="message-seller card-box">
+      <h2>Message Seller (Sam K.)</h2>
+      <form id="message-form" class="stacked-form">
+        <label for="buyer-name">Your Name</label>
+        <input type="text" id="buyer-name" required placeholder="Alex">
+
+        <label for="buyer-email">Your Email</label>
+        <input type="email" id="buyer-email" required placeholder="alex@example.com">
+
+        <label for="buyer-msg">Message or Offer</label>
+        <textarea id="buyer-msg" rows="4" required>Hey Sam! Is the Half Dome tent still available? I could meet up this week.</textarea>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="message-status" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ReTrek Outdoor Exchange. Keep good gear on the trail.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
