@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osprey Atmos AG 65 Pack — ReTrek</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">ReTrek</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html" class="active">Browse Gear</a></li>
+        <li><a href="sell.html">Sell Gear</a></li>
+        <li><a href="about.html">About &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Item Photo Gallery -->
+    <section class="photo-gallery">
+      <div class="main-photo-wrap">
+        <img id="main-gear-photo" src="images/osprey backpack.jpeg" alt="Osprey Atmos AG 65 Pack main view">
+      </div>
+      <div class="thumb-row">
+        <img class="thumb active" src="images/osprey backpack.jpeg" alt="Osprey pack front view">
+        <img class="thumb" src="images/osprey backpack.jpeg" alt="Osprey pack back suspension view">
+        <img class="thumb" src="images/osprey backpack.jpeg" alt="Osprey pack side view">
+      </div>
+    </section>
+
+    <!-- Condition & Specs -->
+    <section class="gear-specs card-box">
+      <div class="specs-header">
+        <div>
+          <span class="tag">Good</span>
+          <h1>Osprey Atmos AG 65 Pack</h1>
+        </div>
+        <p class="detail-price">$95 <small>(Retail: $340)</small></p>
+      </div>
+
+      <ul class="specs-list">
+        <li><strong>Brand:</strong> Osprey</li>
+        <li><strong>Capacity / Size:</strong> 65 Liters (Men's Medium)</li>
+        <li><strong>Weight:</strong> 4 lbs 11 oz</li>
+        <li><strong>Pickup Area:</strong> Missoula, MT (South Hills / Pattee Canyon)</li>
+      </ul>
+
+      <div class="wear-notes">
+        <h3>Wear &amp; Tear Notes</h3>
+        <p>Used for two seasons of backpacking in the Mission Mountains. Anti-Gravity mesh suspension, hip belt pockets, and all buckles work great. Minor trail dust near the bottom panel and a small scuff on the lid, but zero tears.</p>
+      </div>
+    </section>
+
+    <!-- Message Seller Box -->
+    <section class="message-seller card-box">
+      <h2>Message Seller (Jordan M.)</h2>
+      <form id="message-form" class="stacked-form">
+        <label for="buyer-name">Your Name</label>
+        <input type="text" id="buyer-name" required placeholder="Alex">
+
+        <label for="buyer-email">Your Email</label>
+        <input type="email" id="buyer-email" required placeholder="alex@example.com">
+
+        <label for="buyer-msg">Message or Offer</label>
+        <textarea id="buyer-msg" rows="4" required>Hi Jordan! Is the Osprey Atmos 65 still available? Would love to check the torso fit this week.</textarea>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="message-status" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 ReTrek Outdoor Exchange. Keep good gear on the trail.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
