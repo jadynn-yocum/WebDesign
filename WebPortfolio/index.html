@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReTrek — Used Outdoor Gear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- GLOBAL NAV (Excluded from 15-component cap) -->
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">ReTrek</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="browse.html">Browse Gear</a></li>
+        <li><a href="sell.html">Sell Gear</a></li>
+        <li><a href="about.html">About &amp; FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT (Components 1, 2 & 3) -->
+  <main>
+    <!-- Component 1: Hero Banner (Library) -->
+    <section class="hero-banner">
+      <h1>Trail-Tested Gear, Without the Retail Price.</h1>
+      <p>Buy and sell quality secondhand tents, packs, jackets, and boots with local hikers.</p>
+      <div class="hero-actions">
+        <a href="browse.html" class="btn btn-primary">Browse Gear</a>
+        <a href="sell.html" class="btn btn-secondary">Sell Your Gear</a>
+      </div>
+    </section>
+
+    <!-- Component 2: Category Quick-Links (Library) -->
+    <section class="category-links">
+      <h2>Shop by Category</h2>
+      <div class="grid-4">
+        <a href="browse.html?cat=tents" class="cat-card">Tents &amp; Shelter</a>
+        <a href="browse.html?cat=packs" class="cat-card">Backpacks</a>
+        <a href="browse.html?cat=jackets" class="cat-card">Jackets &amp; Layers</a>
+        <a href="browse.html?cat=boots" class="cat-card">Hiking Boots</a>
+      </div>
+    </section>
+
+    <!-- Component 3: Featured Gear Cards (Library) -->
+    <section class="featured-gear">
+      <h2>Recently Listed Gear</h2>
+      <div class="grid-3">
+        <article class="gear-card">
+          <img src="images/REI tent.jpeg" alt="REI Half Dome 2 Plus Tent">
+          <span class="tag">Like New</span>
+          <h3>REI Half Dome 2 Plus Tent</h3>
+          <p class="price">$145</p>
+          <a href="detail-tent.html" class="card-link">View Details</a>
+        </article>
+
+        <article class="gear-card">
+          <img src="images/osprey backpack.jpeg" alt="Osprey Atmos AG 65 Pack">
+          <span class="tag">Good</span>
+          <h3>Osprey Atmos AG 65 Pack</h3>
+          <p class="price">$95</p>
+          <a href="detail-pack.html" class="card-link">View Details</a>
+        </article>
+
+        <article class="gear-card">
+          <img src="images/Patagonia shell.jpeg" alt="Patagonia Torrentshell 3L">
+          <span class="tag">Like New</span>
+          <h3>Patagonia Torrentshell 3L</h3>
+          <p class="price">$110</p>
+          <a href="detail-jacket.html" class="card-link">View Details</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER (Excluded from 15-component cap) -->
+  <footer class="site-footer">
+    <p>&copy; 2026 ReTrek Outdoor Exchange. Keep good gear on the trail.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
